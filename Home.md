@@ -1,5 +1,5 @@
 Welcome to the awesome-maps wiki!
-这里有我精选的各种好看的地图作品
+这里有我精选的各种好看的地图作品。
 # 01 via Kowai River
 https://southarrowmaps.co.nz/cartography/3d/mt-torlesse/
 ![](https://southarrowmaps.co.nz/wp-content/uploads/2020/08/MtTorlesse3D-01-scaled.jpg)
